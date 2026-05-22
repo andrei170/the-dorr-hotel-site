@@ -687,7 +687,8 @@ section { padding: clamp(4rem, 8vw, 7rem) 0; }
 .gallery-band-item img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  background: var(--cobalt-mist);
   transition: transform 0.7s ease;
 }
 @media (prefers-reduced-motion: no-preference) {
